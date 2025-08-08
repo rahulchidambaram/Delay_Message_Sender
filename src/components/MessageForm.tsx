@@ -28,7 +28,7 @@ const MessageForm = () => {
   };
 
   return (
-    <div className="max-w-md mx-auto mt-20 p-6 border rounded-lg shadow-sm bg-white space-y-4">
+    <div className="w-full border rounded-lg shadow-lg bg-white p-8 space-y-6">
       <h2 className="text-2xl font-bold text-gray-800">Delay Button</h2>
 
       <Textarea

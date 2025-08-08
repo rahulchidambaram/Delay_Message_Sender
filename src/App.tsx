@@ -2,7 +2,7 @@ import Home from "./pages/Home";
 
 const App = () => {
   return (
-    <div className="flex min-h-svh flex-col items-center justify-center">
+    <div className="min-h-screen flex items-center justify-center">
       <Home />
     </div>
   );
